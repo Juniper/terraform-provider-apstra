@@ -9,7 +9,7 @@ before:
     - sh -c "(cd ../../ && make compliance-with-source)"
     - rm -rf Third_Party_Code.zip Third_Party_Code
     - zip -r Third_Party_Code.zip ../../Third_Party_Code
-    - sh -c "(cd ../../ && make compliance)"
+    - sh -c "(cd ../../ && make compliance && go mod tidy)"
     - cp -pr ../../LICENSE ../../README.md ../../Third_Party_Code ../../terraform-registry-manifest.json .
     - sh -c "(cd ../../ && make docs)"
     - sh -c "[ \"$RELEASE_TEST\" = \"1\" ] || (git update-index --refresh && git diff-index --quiet HEAD --)       || (echo repository not clean after running before hooks; false)"
