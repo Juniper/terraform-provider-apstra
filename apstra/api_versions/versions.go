@@ -12,6 +12,7 @@ const (
 	Apstra611 = "6.1.1"
 	Apstra612 = "6.1.2"
 	Apstra620 = "6.2.0"
+	Apstra621 = "6.2.1"
 
 	GeApstra610 = ">=" + Apstra610
 	GeApstra620 = ">=" + Apstra620
