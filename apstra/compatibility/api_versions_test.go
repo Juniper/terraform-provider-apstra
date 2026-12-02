@@ -18,6 +18,7 @@ func TestSupportedApiVersions(t *testing.T) {
 		apiversions.Apstra611,
 		apiversions.Apstra612,
 		apiversions.Apstra620,
+		apiversions.Apstra621,
 	}
 
 	result := SupportedApiVersions()
@@ -34,8 +35,9 @@ func TestSupportedApiVersionsPretty(t *testing.T) {
 		apiversions.Apstra600 + ", " +
 		apiversions.Apstra610 + ", " +
 		apiversions.Apstra611 + ", " +
-		apiversions.Apstra612 + " and " +
-		apiversions.Apstra620
+		apiversions.Apstra612 + ", " +
+		apiversions.Apstra620 + " and " +
+		apiversions.Apstra621
 
 	result := SupportedApiVersionsPretty()
 	log.Println(result)
