@@ -1,0 +1,3 @@
+kind: internal
+body: 'Remove obsolete package: `internal/system_redundancy_cache`'
+time: 2026-12-07T07:27:10.588489-05:00
