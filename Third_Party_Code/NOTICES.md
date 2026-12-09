@@ -10807,8 +10807,8 @@ SOFTWARE.
 ## golang.org/x/crypto
 
 * Name: golang.org/x/crypto
-* Version: v0.59.0
-* License: [BSD-3-Clause](https://cs.opensource.google/go/x/crypto/+/v0.59.0:LICENSE)
+* Version: v0.61.0
+* License: [BSD-3-Clause](https://cs.opensource.google/go/x/crypto/+/v0.61.0:LICENSE)
 
 ```
 Copyright 2009 The Go Authors.
@@ -10918,8 +10918,8 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ## golang.org/x/net
 
 * Name: golang.org/x/net
-* Version: v0.63.0
-* License: [BSD-3-Clause](https://cs.opensource.google/go/x/net/+/v0.63.0:LICENSE)
+* Version: v0.64.0
+* License: [BSD-3-Clause](https://cs.opensource.google/go/x/net/+/v0.64.0:LICENSE)
 
 ```
 Copyright 2009 The Go Authors.
@@ -10955,8 +10955,8 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ## golang.org/x/sys
 
 * Name: golang.org/x/sys
-* Version: v0.50.0
-* License: [BSD-3-Clause](https://cs.opensource.google/go/x/sys/+/v0.50.0:LICENSE)
+* Version: v0.51.0
+* License: [BSD-3-Clause](https://cs.opensource.google/go/x/sys/+/v0.51.0:LICENSE)
 
 ```
 Copyright 2009 The Go Authors.
