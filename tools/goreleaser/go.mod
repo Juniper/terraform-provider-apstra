@@ -1,6 +1,6 @@
 module tools/goreleaser
 
-go 1.27.1
+go 1.27.5
 
 tool github.com/goreleaser/goreleaser/v2
 
