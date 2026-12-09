@@ -1,0 +1,3 @@
+kind: security
+body: 'Update dependencies of release tool: go-licenses'
+time: 2026-12-09T17:41:12.047273-05:00
