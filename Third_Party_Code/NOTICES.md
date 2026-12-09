@@ -10918,8 +10918,8 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ## golang.org/x/net
 
 * Name: golang.org/x/net
-* Version: v0.64.0
-* License: [BSD-3-Clause](https://cs.opensource.google/go/x/net/+/v0.64.0:LICENSE)
+* Version: v0.65.0
+* License: [BSD-3-Clause](https://cs.opensource.google/go/x/net/+/v0.65.0:LICENSE)
 
 ```
 Copyright 2009 The Go Authors.
