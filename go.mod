@@ -1,6 +1,6 @@
 module github.com/Juniper/terraform-provider-apstra
 
-go 1.27.1
+go 1.27.5
 
 //replace github.com/Juniper/apstra-go-sdk => ../apstra-go-sdk
 

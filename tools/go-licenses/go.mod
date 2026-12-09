@@ -1,6 +1,6 @@
 module tools/go-licenses
 
-go 1.27.1
+go 1.27.5
 
 tool github.com/google/go-licenses/v2
 
