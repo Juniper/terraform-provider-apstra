@@ -4537,11 +4537,11 @@ Exhibit B - "Incompatible With Secondary Licenses" Notice
 ## github.com/hashicorp/hcl/v2
 
 * Name: github.com/hashicorp/hcl/v2
-* Version: v2.24.0
-* License: [MPL-2.0](https://github.com/hashicorp/hcl/blob/v2.24.0/LICENSE)
+* Version: v2.25.0
+* License: [MPL-2.0](https://github.com/hashicorp/hcl/blob/v2.25.0/LICENSE)
 
 ```
-Copyright (c) 2014 HashiCorp, Inc.
+Copyright IBM Corp. 2014, 2026
 
 Mozilla Public License, version 2.0
 
@@ -10776,8 +10776,8 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ## github.com/zclconf/go-cty/cty
 
 * Name: github.com/zclconf/go-cty/cty
-* Version: v1.19.0
-* License: [MIT](https://github.com/zclconf/go-cty/blob/v1.19.0/LICENSE)
+* Version: v1.20.0
+* License: [MIT](https://github.com/zclconf/go-cty/blob/v1.20.0/LICENSE)
 
 ```
 MIT License
@@ -10992,8 +10992,8 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ## golang.org/x/text
 
 * Name: golang.org/x/text
-* Version: v0.44.0
-* License: [BSD-3-Clause](https://cs.opensource.google/go/x/text/+/v0.44.0:LICENSE)
+* Version: v0.45.0
+* License: [BSD-3-Clause](https://cs.opensource.google/go/x/text/+/v0.45.0:LICENSE)
 
 ```
 Copyright 2009 The Go Authors.
@@ -11453,8 +11453,8 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ## google.golang.org/protobuf
 
 * Name: google.golang.org/protobuf
-* Version: v1.36.11
-* License: [BSD-3-Clause](https://github.com/protocolbuffers/protobuf-go/blob/v1.36.11/LICENSE)
+* Version: v1.36.12
+* License: [BSD-3-Clause](https://github.com/protocolbuffers/protobuf-go/blob/v1.36.12/LICENSE)
 
 ```
 Copyright (c) 2018 The Go Authors. All rights reserved.
@@ -11546,4 +11546,3 @@ See the License for the specific language governing permissions and
 limitations under the License.
 
 ```
-
