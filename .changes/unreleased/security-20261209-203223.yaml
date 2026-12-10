@@ -1,0 +1,3 @@
+kind: security
+body: 'Update dependencies: github.com/hashicorp/hc-install, github.com/hashicorp/terraform-exec, github.com/go-git/go-git/v5'
+time: 2026-12-09T20:32:23.45931-05:00
