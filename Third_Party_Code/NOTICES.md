@@ -214,8 +214,8 @@
 ## github.com/ProtonMail/go-crypto
 
 * Name: github.com/ProtonMail/go-crypto
-* Version: v1.3.0
-* License: [BSD-3-Clause](https://github.com/ProtonMail/go-crypto/blob/v1.3.0/LICENSE)
+* Version: v1.5.2
+* License: [BSD-3-Clause](https://github.com/ProtonMail/go-crypto/blob/v1.5.2/LICENSE)
 
 ```
 Copyright (c) 2009 The Go Authors. All rights reserved.
@@ -913,8 +913,8 @@ SOFTWARE.
 ## github.com/cloudflare/circl
 
 * Name: github.com/cloudflare/circl
-* Version: v1.6.1
-* License: [BSD-3-Clause](https://github.com/cloudflare/circl/blob/v1.6.1/LICENSE)
+* Version: v1.6.5
+* License: [BSD-3-Clause](https://github.com/cloudflare/circl/blob/v1.6.5/LICENSE)
 
 ```
 Copyright (c) 2019 Cloudflare. All rights reserved.
@@ -4152,8 +4152,8 @@ Exhibit B - “Incompatible With Secondary Licenses” Notice
 ## github.com/hashicorp/hc-install
 
 * Name: github.com/hashicorp/hc-install
-* Version: v0.9.3
-* License: [MPL-2.0](https://github.com/hashicorp/hc-install/blob/v0.9.3/LICENSE)
+* Version: v0.10.1
+* License: [MPL-2.0](https://github.com/hashicorp/hc-install/blob/v0.10.1/LICENSE)
 
 ```
 Copyright IBM Corp. 2020, 2026
@@ -5266,8 +5266,8 @@ Exhibit B - “Incompatible With Secondary Licenses” Notice
 ## github.com/hashicorp/terraform-exec
 
 * Name: github.com/hashicorp/terraform-exec
-* Version: v0.25.0
-* License: [MPL-2.0](https://github.com/hashicorp/terraform-exec/blob/v0.25.0/LICENSE)
+* Version: v0.26.0
+* License: [MPL-2.0](https://github.com/hashicorp/terraform-exec/blob/v0.26.0/LICENSE)
 
 ```
 Copyright IBM Corp. 2020, 2026
@@ -5651,11 +5651,11 @@ Exhibit B - "Incompatible With Secondary Licenses" Notice
 ## github.com/hashicorp/terraform-json
 
 * Name: github.com/hashicorp/terraform-json
-* Version: v0.27.2
-* License: [MPL-2.0](https://github.com/hashicorp/terraform-json/blob/v0.27.2/LICENSE)
+* Version: v0.29.0
+* License: [MPL-2.0](https://github.com/hashicorp/terraform-json/blob/v0.29.0/LICENSE)
 
 ```
-Copyright (c) 2019 HashiCorp, Inc.
+Copyright IBM Corp. 2019, 2026
 
 Mozilla Public License Version 2.0
 ==================================
@@ -10844,8 +10844,8 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ## golang.org/x/exp/constraints
 
 * Name: golang.org/x/exp/constraints
-* Version: v0.0.0-20251023183803-a4bb9ffd2546
-* License: [BSD-3-Clause](https://cs.opensource.google/go/x/exp/+/a4bb9ffd:LICENSE)
+* Version: v0.0.0-20260410095643-746e56fc9e2f
+* License: [BSD-3-Clause](https://cs.opensource.google/go/x/exp/+/746e56fc:LICENSE)
 
 ```
 Copyright 2009 The Go Authors.
